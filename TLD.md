@@ -6,7 +6,7 @@ TDL:
 * {x} DEC (Instruction Decoder) (Finished in Lab 05)
 * { } FSM (State Machine Module) 
 * {x} ACU (ALU Control Unit) (Finished in Lab 05)
-* { } PC Module
+* {x} PC Module
 * {x} EXT (Sign Extension Module)
 * {x} ADD1 (Adder Module 1)
 * { } ADD2 (Adder Module 2)
