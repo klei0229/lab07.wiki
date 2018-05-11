@@ -10,8 +10,8 @@ TDL:
 * {x} EXT (Sign Extension Module)
 * {x} ADD1 (Adder Module 1)
 * { } ADD2 (Adder Module 2)
-* { } MUX32 (Multiplexer Module 1)
-* { } MUX5 (Multiplexer Module 2)
+* {x} MUX32 (Multiplexer Module 1)
+* {x} MUX5 (Multiplexer Module 2)
 * { } Processor Top Module
 
 
