@@ -1,5 +1,5 @@
 TDL:
-* { } ALU
+* {x} ALU
 * {x} Register Module (Finished in Lab 06)
 * {x} ROM Memory (Finished in Lab 06)
 * {x} RAM Memory (Finished in Lab 06)
